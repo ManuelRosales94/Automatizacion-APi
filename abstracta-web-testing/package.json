@@ -1,0 +1,37 @@
+{
+  "name": "abstracta-web-testing",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "cypress:runner": "cypress open --e2e --browser chrome",
+    "e2e:chrome": "cypress run --browser chrome",
+    "cypress:execution-tags": "cypress run --browser chrome --env tags=@ApproveQuoteEasyTerm",
+    "cypress:execution": "cypress run --spec cypress/e2e/web/features/*",
+    "cypress:api": "cypress run --spec cypress/e2e/web/api/features/*",
+    "cypress:web": "cypress run --spec cypress/e2e/web/features/*",
+    "cypress:execution-cloud-browser-tags": "npx cypress run --browser chrome --headless --env tags=@Regression",
+    "cypress:execution-cloud-browser-tags-GD": "npx cypress run --browser chrome --headless --env tags=@GenerateData",
+    "cypress:dashboard-run-chrome": "npx cypress run --browser chrome --headed --record --key b58a41db-ab0b-42fa-8d9d-0054834c8a97",
+    "cypress:dashboard-run": "npx cypress run --record --key b58a41db-ab0b-42fa-8d9d-0054834c8a97"
+  },
+  "keywords": [
+    "Cypress",
+    "Cucumber",
+    "Page Object Model",
+    "Typescript",
+    "Git",
+    "Github Actions"
+  ],
+  "author": "Manuel",
+  "license": "ISC",
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^20.1.2",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.3",
+    "cypress": "^15.3.0",
+    "typescript": "^5.9.3"
+  },
+  "cypress-cucumber-preprocessor": {
+    "stepDefinitions": "cypress/e2e/**/steps/**/**/*.ts"
+  }
+}

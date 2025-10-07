@@ -1,0 +1,23 @@
+{
+    "PRODUCT_THUMB": ".product-thumb",
+    "PRODUCT_NAME": "h4 a",
+    "ADD_TO_CART_BUTTON": "button[onclick*='cart.add']",
+    "CHECKOUT_BUTTON": "#top-links ul li span",
+    "GUEST_CHECKOUT": "input[value='guest']",
+    "ACCOUNT_BUTTON": "#button-account",
+    "SHIPPING_METHOD_BUTTON": "#button-shipping-method",
+    "AGREE_CHECKBOX": "[name='agree']",
+    "PAYMENT_METHOD_BUTTON": "#button-payment-method",
+    "CONFIRM_BUTTON": "#button-confirm",
+    "INPUT_PAYMENT_FIRSTNAME": "#input-payment-firstname",
+    "INPUT_PAYMENT_LASTNAME": "#input-payment-lastname",
+    "INPUT_PAYMENT_EMAIL": "#input-payment-email",
+    "INPUT_PAYMENT_TELEPHONE": "#input-payment-telephone",
+    "INPUT_PAYMENT_ADDRESS_1": "#input-payment-address-1",
+    "INPUT_PAYMENT_CITY": "#input-payment-city",
+    "INPUT_PAYMENT_POSTCODE": "#input-payment-postcode",
+    "INPUT_PAYMENT_COUNTRY": "#input-payment-country",
+    "INPUT_PAYMENT_ZONE": "#input-payment-zone",
+    "INPUT_PAYMENT_BUTTON_GUEST": "#button-guest",
+    "SUCCESS_MESSAGE": "#content h1"
+}

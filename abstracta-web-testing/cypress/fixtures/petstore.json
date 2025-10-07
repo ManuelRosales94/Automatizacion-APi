@@ -1,0 +1,43 @@
+{
+  "API_BASE_URL": "https://petstore.swagger.io/v2",
+  "ENDPOINTS": {
+    "CREATE_USER": "/user",
+    "GET_USER": "/user/{username}",
+    "UPDATE_USER": "/user/{username}",
+    "DELETE_USER": "/user/{username}",
+    "LOGIN_USER": "/user/login",
+    "LOGOUT_USER": "/user/logout"
+  },
+  "HEADERS": {
+    "CONTENT_TYPE": "application/json",
+    "ACCEPT": "application/json"
+  },
+  "TEST_DATA": {
+    "VALID_USER": {
+      "username": "testuser",
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john@test.com",
+      "password": "password123",
+      "phone": "1234567890",
+      "userStatus": 1
+    },
+    "UPDATED_USER": {
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "email": "jane@updated.com"
+    },
+    "INVALID_USER": {
+      "username": "nonexistentuser"
+    }
+  },
+  "STATUS_CODES": {
+    "SUCCESS": 200,
+    "CREATED": 201,
+    "NOT_FOUND": 404,
+    "BAD_REQUEST": 400,
+    "UNAUTHORIZED": 401,
+    "FORBIDDEN": 403,
+    "INTERNAL_SERVER_ERROR": 500
+  }
+}
